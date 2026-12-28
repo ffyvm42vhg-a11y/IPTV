@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="ChannelOne.ru" tvg-logo="https://i.imgur.com/RUSX0rX.png" group-title="Федеральные · МСК" tvg-name="Первый канал HD (720p)",Первый канал HD (720p)
+https://bl.rutube.ru/livestream/c58f502c7bb34a8fcdd976b221fca292/index.m3u8?s=84p6o5De6P9YnBmxeJYtzA&e=2097153895
 #EXTINF:-1 tvg-id="ChannelOne.ru" tvg-logo="https://i.imgur.com/RUSX0rX.png" group-title="Федеральные · МСК" tvg-name="Первый канал (270×152)",Первый канал (270×152)
 https://cdn.ntv.ru/vitrina18/index.m3u8
 #EXTINF:-1 tvg-id="Zvezda.ru@HD" tvg-name="Звезда (1080p)" tvg-logo="https://i.imgur.com/4PAcpfM.png" group-title="Федеральные · МСК",Звезда (1080p)

@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="ChannelOne.ru" tvg-logo="https://i.imgur.com/RUSX0rX.png" group-title="Федеральные · МСК" tvg-name="Первый канал (270×152)",Первый канал (270×152)
+https://cdn.ntv.ru/vitrina18/index.m3u8
 #EXTINF:-1 tvg-id="Zvezda.ru@HD" tvg-name="Звезда (1080p)" tvg-logo="https://i.imgur.com/4PAcpfM.png" group-title="Федеральные · МСК",Звезда (1080p)
 https://tvzvezda.bonus-tv.ru/cdn/tvzvezda/playlist.m3u8
 #EXTINF:-1 tvg-id="Mir.ru@HD" tvg-name="Мир (международная версия, 1080p) [не круглосуточно]" tvg-logo="https://i.imgur.com/AqWaJT8.png" group-title="Федеральные · МСК",Мир (международная версия, 1080p) [не круглосуточно]
@@ -13,6 +15,24 @@ https://stream.smotrim.ru/hls2/givc11_hd/playlist_4.m3u8
 https://live.smotrim.ru/vgtrk/0/kultura-hd/index.m3u8
 #EXTINF:-1 tvg-id="Spas.ru@SD" tvg-name="Спас (576p)" tvg-logo="https://i.imgur.com/yY39nMg.png" group-title="Федеральные · МСК",Спас (576p)
 https://tvspas.mediacdn.ru/cdn/spas/playlist.m3u8
+#EXTINF:-1 tvg-id="TNT.ru" tvg-logo="https://i.ibb.co/HDmdRFR1/N-Baltic-2025.webp" group-title="Федеральные · МСК" tvg-name="ТНТ (270×152)",ТНТ (270×152)
+https://cdn.ntv.ru/vitrina17/index.m3u8
+#EXTINF:-1 tvg-id="STS.ru" tvg-logo="https://i.imgur.com/ilUzAeb.png" group-title="Федеральные · МСК" tvg-name="СТС (270×152)",СТС (270×152)
+https://cdn.ntv.ru/vitrina14/index.m3u8
+#EXTINF:-1 tvg-id="OTR.ru" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9c/OTR_2025_logo.svg" group-title="Федеральные · МСК" tvg-name="ОТР (270×152)",ОТР (270×152)
+https://cdn.ntv.ru/vitrina19/index.m3u8
+#EXTINF:-1 tvg-id="Channel5.ru" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/5-tv_logo_%282023%29.svg/960px-5-tv_logo_%282023%29.svg.png" group-title="Федеральные · МСК" tvg-name="Пятый канал (270×152)",Пятый канал (270×152)
+https://cdn.ntv.ru/vitrina8/index.m3u8
+#EXTINF:-1 tvg-id="Friday.ru" tvg-logo="https://i.imgur.com/UfmlXxe.png" group-title="Федеральные · МСК" tvg-name="Пятница! (270×152)",Пятница! (270×152)
+https://cdn.ntv.ru/vitrina7/index.m3u8
+#EXTINF:-1 tvg-id="Domashniy.ru" tvg-logo="https://i.imgur.com/WaLwOyt.jpeg" group-title="Федеральные · МСК" tvg-name="Домашний (270×152)",Домашний (270×152)
+https://cdn.ntv.ru/vitrina1/index.m3u8
+#EXTINF:-1 tvg-id="TV3.ru" tvg-logo="https://i.imgur.com/JLAvq8O.png" group-title="Федеральные · МСК" tvg-name="ТВ-3 (270×152)",ТВ-3 (270×152)
+https://cdn.ntv.ru/vitrina16/index.m3u8
+#EXTINF:-1 tvg-id="RENTV.ru" tvg-logo="https://i.imgur.com/0Tu5lte.png" group-title="Федеральные · МСК" tvg-name="РЕН ТВ (270×152)",РЕН ТВ (270×152)
+https://cdn.ntv.ru/vitrina9/index.m3u8
+#EXTINF:-1 tvg-id="TVCentr.ru" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/72/TV_Tsentr_2013_Logo.svg" group-title="Федеральные · МСК" tvg-name="ТВ Центр",ТВ Центр
+https://tvc-hls.cdnvideo.ru/tvc-res/smil:vd9221.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="360News.ru@SD" tvg-name="360° News (1080p)" tvg-logo="https://i.imgur.com/YXDeX8q.png" group-title="Новости",360° News (1080p)
 https://edge-tv-ll.facecast.io/evacoder_hls_hi/UBZfFgtKB1JwTwoDERNQVGGs/index.m3u8
 #EXTINF:-1 tvg-id="EuronewsRussian.fr@SD" tvg-name="Euronews (рус.) (720p)" tvg-logo="https://i.imgur.com/8t9mdg9.png" group-title="Новости",Euronews (рус.) (720p)
@@ -31,6 +51,14 @@ https://rfe-ingest.akamaized.net/hls/live/2033043/tvmc05/master.m3u8
 http://online-video.rbc.ru/online2/rbctv.m3u8
 #EXTINF:-1 tvg-id="Tolk.ru@HD" tvg-name="Толк (720p)" tvg-logo="https://i.imgur.com/l7JZ79P.png" group-title="Новости",Толк (720p)
 http://live-tolknews.cdnvideo.ru/tolknews/stream/playlist.m3u8
+#EXTINF:-1 tvg-id="CGTNRussian.cn@SD" tvg-logo="https://i.imgur.com/nDWkCmL.png" group-title="Новости" tvg-name="CGTN на русском",CGTN на русском
+https://russian-liveali.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802cd/playlist.m3u8
+#EXTINF:-1 tvg-id="DW.de@Russian" tvg-logo="https://i.imgur.com/8MRNFb9.png" group-title="Новости" tvg-name="DW на русском",DW на русском
+https://dwamdstream110.akamaized.net/hls/live/2017971/dwstream110/master.m3u8
+#EXTINF:-1 tvg-id="TVRain.nl@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Tvrain.svg/960px-Tvrain.svg.png" group-title="Новости" tvg-name="Дождь",Дождь
+https://wl.tvrain.tv/transcode/ngrp:ses_all/playlist.m3u8
+#EXTINF:-1 tvg-id="VmesteRF.ru@SD" tvg-logo="https://i.imgur.com/KI1qZNc.png" group-title="Новости" tvg-name="Вместе-РФ",Вместе-РФ
+https://qcpdqumitwf.a.trbcdn.net/livemastersrt/pr4mw_lvie-vmesterf-srt.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="MMATVcom.ru@SD" tvg-name="MMA-TV.com (1080p)" tvg-logo="https://i.imgur.com/QhdxNsB.png" group-title="Спортивные",MMA-TV.com (1080p)
 https://streams2.sofast.tv/vglive-sk-462904/playlist.m3u8
 #EXTINF:-1 tvg-id="AstrahanRuSport.ru@SD" tvg-name="Астрахань.Ру Спорт (720p)" tvg-logo="https://i.imgur.com/BKaEtqL.png" group-title="Спортивные",Астрахань.Ру Спорт (720p)
@@ -39,6 +67,8 @@ https://streaming.astrakhan.ru/astrakhanrusporthd/playlist.m3u8
 https://stitch.teletarget.ru/vintera/motodrive/index.m3u8
 #EXTINF:-1 tvg-id="Sportivnyy.ru@SD" tvg-name="Спортивный (1080p)" tvg-logo="https://i.imgur.com/ujS6mMo.png" group-title="Спортивные",Спортивный (1080p)
 https://live-3.otcnet.ru/sportivny/index.m3u8
+#EXTINF:-1 tvg-id="Match.ru" tvg-logo="https://i.imgur.com/iKZvKyP.png" group-title="Спортивные" tvg-name="Матч ТВ (270×152)",Матч ТВ (270×152)
+https://cdn.ntv.ru/vitrina4/index.m3u8
 #EXTINF:-1 tvg-id="SmileTV.ru@HD" tvg-name="Смайл ТВ (720p)" tvg-logo="https://static.tildacdn.com/tild3936-3138-4234-b536-326531343933/-_13x.png" group-title="Детские",Смайл ТВ (720p)
 https://5d23269b3ec0c.streamlock.net/WEB_Smilik/ngrp:Smilik.stream-adaptive/playlist.m3u8
 #EXTINF:-1 tvg-id="Smotrim100Detskoe.ru@SD" tvg-name="Смотрим 100% Детское (1080p)" tvg-logo="https://i.imgur.com/1hsNeTa.png" group-title="Детские",Смотрим 100% Детское (1080p)
@@ -47,6 +77,12 @@ https://stream.smotrim.ru/hls2/fasttv05/playlist_3.m3u8
 https://bsttv.bonus-tv.ru/cdn/tamyr/playlist.m3u8
 #EXTINF:-1 tvg-id="Tooku.ru@SD" tvg-name="ТооКу (1080p)" tvg-logo="https://tooku.ru/wp-content/uploads/2024/11/tooku-kanal-logo.png" group-title="Детские",ТооКу (1080p)
 http://live-saha.cdnvideo.ru/saha/tooky/playlist.m3u8
+#EXTINF:-1 tvg-id="Carousel.ru" tvg-logo="https://i.imgur.com/4wmnx1W.png" group-title="Детские" tvg-name="Карусель",Карусель
+https://stream.smotrim.ru/hls2/karusel/playlist_3.m3u8
+#EXTINF:-1 tvg-id="RadostMoya.ru" tvg-logo="https://i.imgur.com/B5FA62o.png" group-title="Детские" tvg-name="Радость моя",Радость моя
+https://radm.mediacdn.ru/cdn/radost/playlist_sdhigh.m3u8
+#EXTINF:-1 tvg-id="Solnce.ru" tvg-logo="https://i.imgur.com/HCefxaK.png" group-title="Детские" tvg-name="Солнце",Солнце
+https://tv.mediacdn.ru/live/solntse/playlist.m3u8
 #EXTINF:-1 tvg-name="КиноМеню" tvg-logo="https://ngrch.github.io/iptv/logos/kinomenyu.png" group-title="Кино и сериалы",КиноМеню
 https://stitch.teletarget.ru/vintera/kinomenu/index.m3u8
 #EXTINF:-1 tvg-name="Киносезон" tvg-logo="https://ngrch.github.io/iptv/logos/kinosezon.png" group-title="Кино и сериалы",Киносезон
@@ -75,6 +111,12 @@ https://cdn.ntv.ru/th_hit/playlist.m3u8
 https://live-maidantv.cdnvideo.ru/maidantv/maidantv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="MuzSoyuz.ru@SD" tvg-name="Муз Союз (576p)" tvg-logo="https://i.imgur.com/Puk1Bhx.png" group-title="Музыкальные",Муз Союз (576p)
 https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz2/muzsoyuz.6fw0-58xp-acts-esy0/playlist.m3u8
+#EXTINF:-1 tvg-id="StranaFM.ru@SD" tvg-logo="https://i.imgur.com/WsPlKJJ.png" group-title="Музыкальные" tvg-name="Страна FM",Страна FM
+https://live-stranafm.cdnvideo.ru/stranafm/smil:stranafm.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="MuzTV.ru" tvg-logo="https://i.imgur.com/BtqrHmz.png" group-title="Музыкальные" tvg-name="Муз-ТВ (270×152)",Муз-ТВ (270×152)
+https://cdn.ntv.ru/vitrina5/index.m3u8
+#EXTINF:-1 tvg-id="ShansonTV.ru" tvg-logo="https://shanson.tv/wp-content/uploads/2025/12/pics.31.png" group-title="Музыкальные" tvg-name="Шансон ТВ",Шансон ТВ
+https://hls-shansontv.cdnvideo.ru/shansontv/smil:shansontv.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="Joy Cook" tvg-logo="https://ngrch.github.io/iptv/logos/joy-cook.png" group-title="Познавательные",Joy Cook
 https://stitch.teletarget.ru/peerstv/joycook/index.m3u8
 #EXTINF:-1 tvg-id="RTDocumentary.ru@Russian" tvg-name="RT Документальный (1080p)" tvg-logo="https://i.imgur.com/aeu5zIC.png" group-title="Познавательные",RT Документальный (1080p)
@@ -95,6 +137,8 @@ https://cdn.ntv.ru/th_pravo/playlist.m3u8
 http://stitch.teletarget.ru/vintera/flighttv/index.m3u8
 #EXTINF:-1 tvg-id="Smotrim100Fakty.ru@SD" tvg-name="Смотрим 100% Факты (1080p)" tvg-logo="https://i.imgur.com/dB3cJzO.png" group-title="Познавательные",Смотрим 100% Факты (1080p)
 https://stream.smotrim.ru/hls2/fasttv06/playlist_3.m3u8
+#EXTINF:-1 tvg-id="Ministerstvoidey.ru@SD" tvg-logo="https://minidey.ru/media/images/minidey_banner.png" group-title="Познавательные" tvg-name="Министерство идей",Министерство идей
+https://live-minidey.cdnvideo.ru/minidey-srt/minidey/playlist.m3u8
 #EXTINF:-1 tvg-id="Prosveshchenie.ru@SD" tvg-name="Просвещение (576p)" tvg-logo="https://i.imgur.com/uppFhhq.png" group-title="Культура и образование",Просвещение (576p)
 http://cdn-01.bonus-tv.ru/prosveschenie_edge/index.m3u8
 #EXTINF:-1 tvg-id="FashionTV.ru@SD" tvg-name="FashionTV (Russia) (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Fashion_TV_logo.svg/960px-Fashion_TV_logo.svg.png" group-title="Развлекательные и стиль жизни",FashionTV (Russia) (1080p)
@@ -111,6 +155,8 @@ https://stream.smotrim.ru/hls2/fasttv09/playlist_3.m3u8
 http://tvoetv.space:8080/tvoetv/index.m3u8
 #EXTINF:-1 tvg-id="TvoyeTVYumor.ru@SD" tvg-name="Твоё ТВ Юмор (1080p)" tvg-logo="https://smotret.tv/images/tvoe-tv-yumor.webp" group-title="Развлекательные и стиль жизни",Твоё ТВ Юмор (1080p)
 http://tvoetv.space:8080/tvoetv_humor/index.m3u8
+#EXTINF:-1 tvg-id="NTVSvoyaigra.ru" tvg-logo="" group-title="Развлекательные и стиль жизни" tvg-name="НТВ Своя игра",НТВ Своя игра
+https://cdn-dvr.ntv.ru/svoya_igra/index.m3u8
 #EXTINF:-1 tvg-id="Channel12.ru@SD" tvg-name="12 канал (1080p)" tvg-logo="https://i.imgur.com/OA9hm6e.png" group-title="Региональные и общие",12 канал (1080p)
 https://12channel.bonus-tv.ru/cdn/12channel/playlist.m3u8
 #EXTINF:-1 tvg-id="360.ru@SD" tvg-name="360° (1080p)" tvg-logo="https://i.imgur.com/VTJqdoX.png" group-title="Региональные и общие",360° (1080p)
@@ -219,6 +265,12 @@ https://live-gtrk.smotrim.ru/vgtrk/chelyabinsk/ural24-hd/index.m3u8
 https://live-ugratv.cdnvideo.ru/ugratv/ugratv/playlist.m3u8
 #EXTINF:-1 tvg-id="YaPervyy.ru@HD" tvg-name="ЯПервый (1080p)" tvg-logo="https://yarreg.ru/gallery/news/2025/03/293241/3.jpeg" group-title="Региональные и общие",ЯПервый (1080p)
 https://yaroslavl.mediacdn.ru/cdn/pervyaroslavsk/playlist.m3u8
+#EXTINF:-1 tvg-id="OTVPrim.ru@SD" tvg-logo="https://i.imgur.com/2zd8trG.png" group-title="Региональные и общие" tvg-name="ОТВ-Прим",ОТВ-Прим
+https://jz2lo90hnpy.a.trbcdn.net/livemaster/yo8gr_live-5gorrrfpouq.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="TNVPlanet.ru@SD" tvg-logo="https://i.imgur.com/ijA1zDw.png" group-title="Региональные и общие" tvg-name="ТНВ-Планета",ТНВ-Планета
+https://planeta.mediacdn.ru/cdn/tnvplanet/playlist.m3u8
+#EXTINF:-1 tvg-id="TelekanalKrasnodar.ru@HD" tvg-logo="https://i.imgur.com/YVtutzp.png" group-title="Региональные и общие" tvg-name="Краснодар",Краснодар
+https://live-tvkrasnodar.cdnvideo.ru/tvkrasnodar/tvkrasnodar.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="3ABNRussia.ru@SD" tvg-name="3ABN Russia (720p)" tvg-logo="https://i.imgur.com/4fhBbam.png" group-title="Религиозные",3ABN Russia (720p)
 https://hls.tv.3angels.ru/stream.m3u8
 #EXTINF:-1 tvg-id="HopeChannelRussia.ru@SD" tvg-name="Hope Channel Russia (720p)" tvg-logo="https://i.imgur.com/ah6VnFJ.png" group-title="Религиозные",Hope Channel Russia (720p)

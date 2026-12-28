@@ -1,49 +1,81 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="ChannelOne.ru" tvg-name="Первый канал Full HD (1080p)" tvg-logo="https://epg.iptvx.one/picons/pervy.png" group-title="Федеральные · МСК",Первый канал Full HD (1080p)
+#EXTINF:-1 tvg-id="ChannelOne.ru" tvg-name="Первый канал Full HD (1080p)" tvg-logo="https://epg.iptvx.one/picons/pervy.png" group-title="Федеральные",Первый канал Full HD (1080p)
 https://flussonic.mkpnet.ru/tv-6627128383f0f7a9/video.m3u8
-#EXTINF:-1 tvg-id="ChannelOne.ru" tvg-logo="https://i.imgur.com/RUSX0rX.png" group-title="Федеральные · МСК" tvg-name="Первый канал HD (720p)",Первый канал HD (720p)
+#EXTINF:-1 tvg-id="ChannelOne.ru" tvg-logo="https://i.imgur.com/RUSX0rX.png" group-title="Федеральные" tvg-name="Первый канал HD (720p)",Первый канал HD (720p)
 https://bl.rutube.ru/livestream/c58f502c7bb34a8fcdd976b221fca292/index.m3u8?s=84p6o5De6P9YnBmxeJYtzA&e=2097153895
-#EXTINF:-1 tvg-id="ChannelOne.ru" tvg-logo="https://i.imgur.com/RUSX0rX.png" group-title="Федеральные · МСК" tvg-name="Первый канал (270×152)",Первый канал (270×152)
+#EXTINF:-1 tvg-id="ChannelOne.ru" tvg-logo="https://i.imgur.com/RUSX0rX.png" group-title="Федеральные" tvg-name="Первый канал (270×152)",Первый канал (270×152)
 https://cdn.ntv.ru/vitrina18/index.m3u8
-#EXTINF:-1 tvg-id="Zvezda.ru@HD" tvg-name="Звезда (1080p)" tvg-logo="https://i.imgur.com/4PAcpfM.png" group-title="Федеральные · МСК",Звезда (1080p)
+#EXTINF:-1 tvg-id="Zvezda.ru@HD" tvg-name="Звезда (1080p)" tvg-logo="https://i.imgur.com/4PAcpfM.png" group-title="Федеральные",Звезда (1080p)
 https://tvzvezda.bonus-tv.ru/cdn/tvzvezda/playlist.m3u8
-#EXTINF:-1 tvg-id="Mir.ru@HD" tvg-name="Мир (международная версия, 1080p) [не круглосуточно]" tvg-logo="https://i.imgur.com/AqWaJT8.png" group-title="Федеральные · МСК",Мир (международная версия, 1080p) [не круглосуточно]
+#EXTINF:-1 tvg-id="Mir.ru@HD" tvg-name="Мир (международная версия, 1080p) [не круглосуточно]" tvg-logo="https://i.imgur.com/AqWaJT8.png" group-title="Федеральные",Мир (международная версия, 1080p) [не круглосуточно]
 http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8
-#EXTINF:-1 tvg-id="NTV.ru@HD" tvg-name="НТВ HD" tvg-logo="https://i.imgur.com/9r1BKzK.png" group-title="Федеральные · МСК",НТВ HD
+#EXTINF:-1 tvg-id="NTV.ru@HD" tvg-name="НТВ HD" tvg-logo="https://i.imgur.com/9r1BKzK.png" group-title="Федеральные",НТВ HD
 https://cdn.ntv.ru/ntv0/playlist.m3u8
-#EXTINF:-1 tvg-id="Russia1.ru@SD" tvg-name="Россия 1 (1080p)" tvg-logo="https://i.imgur.com/Osd2JHL.png" group-title="Федеральные · МСК",Россия 1 (1080p)
+#EXTINF:-1 tvg-id="NTV.ru@Plus1" tvg-name="НТВ МСК+1 (576p)" tvg-logo="https://i.imgur.com/9r1BKzK.png" group-title="Федеральные",НТВ МСК+1 (576p)
+https://cdn.ntv.ru/ntv1/playlist.m3u8
+#EXTINF:-1 tvg-id="NTV.ru@Plus2" tvg-name="НТВ МСК+2 (576p)" tvg-logo="https://i.imgur.com/9r1BKzK.png" group-title="Федеральные",НТВ МСК+2 (576p)
+https://cdn.ntv.ru/ntv2/playlist.m3u8
+#EXTINF:-1 tvg-id="NTV.ru@Plus4" tvg-name="НТВ МСК+4 (576p)" tvg-logo="https://i.imgur.com/9r1BKzK.png" group-title="Федеральные",НТВ МСК+4 (576p)
+https://cdn.ntv.ru/ntv4/playlist.m3u8
+#EXTINF:-1 tvg-id="NTV.ru@Plus7" tvg-name="НТВ МСК+7 (576p)" tvg-logo="https://i.imgur.com/9r1BKzK.png" group-title="Федеральные",НТВ МСК+7 (576p)
+https://cdn.ntv.ru/ntv7/playlist.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru@SD" tvg-name="Россия 1 (1080p)" tvg-logo="https://i.imgur.com/Osd2JHL.png" group-title="Федеральные",Россия 1 (1080p)
 https://live.smotrim.ru/vgtrk/0/russia1-hd/index.m3u8
-#EXTINF:-1 tvg-id="Russia24.ru@SD" tvg-name="Россия 24 (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" group-title="Федеральные · МСК",Россия 24 (1080p)
+#EXTINF:-1 tvg-id="Russia1.ru@Plus1" tvg-name="Россия 1 МСК+1 (1080p)" tvg-logo="https://i.imgur.com/Osd2JHL.png" group-title="Федеральные",Россия 1 МСК+1 (1080p)
+https://stream.smotrim.ru/hls2/russia1_plus1/playlist_5.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru@Plus2" tvg-name="Россия 1 МСК+2 (1080p)" tvg-logo="https://i.imgur.com/Osd2JHL.png" group-title="Федеральные",Россия 1 МСК+2 (1080p)
+https://stream.smotrim.ru/hls2/russia1_plus2/playlist_5.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru@Plus3" tvg-name="Россия 1 МСК+3 (1080p)" tvg-logo="https://i.imgur.com/Osd2JHL.png" group-title="Федеральные",Россия 1 МСК+3 (1080p)
+https://stream.smotrim.ru/hls2/russia1_plus3/playlist_5.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru@Plus4" tvg-name="Россия 1 МСК+4 (1080p)" tvg-logo="https://i.imgur.com/Osd2JHL.png" group-title="Федеральные",Россия 1 МСК+4 (1080p)
+https://stream.smotrim.ru/hls2/russia1_plus4/playlist_5.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru@Plus5" tvg-name="Россия 1 МСК+5 (1080p)" tvg-logo="https://i.imgur.com/Osd2JHL.png" group-title="Федеральные",Россия 1 МСК+5 (1080p)
+https://stream.smotrim.ru/hls2/russia1_plus5/playlist_5.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru@Plus6" tvg-name="Россия 1 МСК+6 (1080p)" tvg-logo="https://i.imgur.com/Osd2JHL.png" group-title="Федеральные",Россия 1 МСК+6 (1080p)
+https://stream.smotrim.ru/hls2/russia1_plus6/playlist_5.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru@Plus7" tvg-name="Россия 1 МСК+7 (1080p)" tvg-logo="https://i.imgur.com/Osd2JHL.png" group-title="Федеральные",Россия 1 МСК+7 (1080p)
+https://stream.smotrim.ru/hls2/russia1_plus7/playlist_5.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru@Plus8" tvg-name="Россия 1 МСК+8 (1080p)" tvg-logo="https://i.imgur.com/Osd2JHL.png" group-title="Федеральные",Россия 1 МСК+8 (1080p)
+https://stream.smotrim.ru/hls2/russia1_plus8/playlist_5.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru@Plus9" tvg-name="Россия 1 МСК+9 (1080p)" tvg-logo="https://i.imgur.com/Osd2JHL.png" group-title="Федеральные",Россия 1 МСК+9 (1080p)
+https://stream.smotrim.ru/hls2/russia1_plus9/playlist_5.m3u8
+#EXTINF:-1 tvg-id="Russia24.ru@SD" tvg-name="Россия 24 (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/960px-Rossiya-24_Logo.svg.png" group-title="Федеральные",Россия 24 (1080p)
 https://stream.smotrim.ru/hls2/givc11_hd/playlist_4.m3u8
-#EXTINF:-1 tvg-id="RussiaK.ru@HD" tvg-name="Россия К (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Russia-Cultura.svg/960px-Russia-Cultura.svg.png" group-title="Федеральные · МСК",Россия К (1080p)
+#EXTINF:-1 tvg-id="RussiaK.ru@HD" tvg-name="Россия К (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Russia-Cultura.svg/960px-Russia-Cultura.svg.png" group-title="Федеральные",Россия К (1080p)
 https://live.smotrim.ru/vgtrk/0/kultura-hd/index.m3u8
-#EXTINF:-1 tvg-id="Spas.ru@SD" tvg-name="Спас (576p)" tvg-logo="https://i.imgur.com/yY39nMg.png" group-title="Федеральные · МСК",Спас (576p)
+#EXTINF:-1 tvg-id="RussiaK.ru@Plus2" tvg-name="Россия К МСК+2 (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Russia-Cultura.svg/960px-Russia-Cultura.svg.png" group-title="Федеральные",Россия К МСК+2 (1080p)
+https://stream.smotrim.ru/hls2/russia_k_dubl1/playlist_5.m3u8
+#EXTINF:-1 tvg-id="RussiaK.ru@Plus4" tvg-name="Россия К МСК+4 (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Russia-Cultura.svg/960px-Russia-Cultura.svg.png" group-title="Федеральные",Россия К МСК+4 (1080p)
+https://stream.smotrim.ru/hls2/russia_k_dubl2/playlist_5.m3u8
+#EXTINF:-1 tvg-id="RussiaK.ru@Plus7" tvg-name="Россия К МСК+7 (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Russia-Cultura.svg/960px-Russia-Cultura.svg.png" group-title="Федеральные",Россия К МСК+7 (1080p)
+https://stream.smotrim.ru/hls2/russia_k_dubl3/playlist_5.m3u8
+#EXTINF:-1 tvg-id="Spas.ru@SD" tvg-name="Спас (576p)" tvg-logo="https://i.imgur.com/yY39nMg.png" group-title="Федеральные",Спас (576p)
 https://tvspas.mediacdn.ru/cdn/spas/playlist.m3u8
-#EXTINF:-1 tvg-id="TNT.ru" tvg-logo="https://i.ibb.co/HDmdRFR1/N-Baltic-2025.webp" group-title="Федеральные · МСК" tvg-name="ТНТ (1080p)",ТНТ (1080p)
+#EXTINF:-1 tvg-id="TNT.ru" tvg-logo="https://i.ibb.co/HDmdRFR1/N-Baltic-2025.webp" group-title="Федеральные" tvg-name="ТНТ (1080p)",ТНТ (1080p)
 https://bl.rutube.ru/livestream/546602986e6a424d74d594876ddb3f04/index.m3u8?s=K-z3nz49R1oGQ-5yPSd8pg&e=2082157024
-#EXTINF:-1 tvg-id="TNT.ru" tvg-logo="https://i.ibb.co/HDmdRFR1/N-Baltic-2025.webp" group-title="Федеральные · МСК" tvg-name="ТНТ (270×152)",ТНТ (270×152)
+#EXTINF:-1 tvg-id="TNT.ru" tvg-logo="https://i.ibb.co/HDmdRFR1/N-Baltic-2025.webp" group-title="Федеральные" tvg-name="ТНТ (270×152)",ТНТ (270×152)
 https://cdn.ntv.ru/vitrina17/index.m3u8
-#EXTINF:-1 tvg-id="STS.ru" tvg-logo="https://i.imgur.com/ilUzAeb.png" group-title="Федеральные · МСК" tvg-name="СТС (270×152)",СТС (270×152)
+#EXTINF:-1 tvg-id="STS.ru" tvg-logo="https://i.imgur.com/ilUzAeb.png" group-title="Федеральные" tvg-name="СТС (270×152)",СТС (270×152)
 https://cdn.ntv.ru/vitrina14/index.m3u8
-#EXTINF:-1 tvg-id="OTR.ru" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9c/OTR_2025_logo.svg" group-title="Федеральные · МСК" tvg-name="ОТР (720p)",ОТР (720p)
+#EXTINF:-1 tvg-id="OTR.ru" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9c/OTR_2025_logo.svg" group-title="Федеральные" tvg-name="ОТР (720p)",ОТР (720p)
 https://bl.rutube.ru/livestream/faa934385b83f9e8a92f5484defae5fa/index.m3u8?s=LH5S5qEP4JGhP8BL3GY_1g&e=2097192867
-#EXTINF:-1 tvg-id="OTR.ru" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9c/OTR_2025_logo.svg" group-title="Федеральные · МСК" tvg-name="ОТР (270×152)",ОТР (270×152)
+#EXTINF:-1 tvg-id="OTR.ru" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9c/OTR_2025_logo.svg" group-title="Федеральные" tvg-name="ОТР (270×152)",ОТР (270×152)
 https://cdn.ntv.ru/vitrina19/index.m3u8
-#EXTINF:-1 tvg-id="Channel5.ru" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/5-tv_logo_%282023%29.svg/960px-5-tv_logo_%282023%29.svg.png" group-title="Федеральные · МСК" tvg-name="Пятый канал (270×152)",Пятый канал (270×152)
+#EXTINF:-1 tvg-id="Channel5.ru" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/5-tv_logo_%282023%29.svg/960px-5-tv_logo_%282023%29.svg.png" group-title="Федеральные" tvg-name="Пятый канал (270×152)",Пятый канал (270×152)
 https://cdn.ntv.ru/vitrina8/index.m3u8
-#EXTINF:-1 tvg-id="Friday.ru" tvg-logo="https://i.imgur.com/UfmlXxe.png" group-title="Федеральные · МСК" tvg-name="Пятница! (1080p)",Пятница! (1080p)
+#EXTINF:-1 tvg-id="Friday.ru" tvg-logo="https://i.imgur.com/UfmlXxe.png" group-title="Федеральные" tvg-name="Пятница! (1080p)",Пятница! (1080p)
 https://bl.rutube.ru/livestream/9f87a9a0cecbe773be6fddcbd93585ac/index.m3u8?s=tc88PJWoEwxaJn_Iy8xXNA&e=2097153900
-#EXTINF:-1 tvg-id="Friday.ru" tvg-logo="https://i.imgur.com/UfmlXxe.png" group-title="Федеральные · МСК" tvg-name="Пятница! (270×152)",Пятница! (270×152)
+#EXTINF:-1 tvg-id="Friday.ru" tvg-logo="https://i.imgur.com/UfmlXxe.png" group-title="Федеральные" tvg-name="Пятница! (270×152)",Пятница! (270×152)
 https://cdn.ntv.ru/vitrina7/index.m3u8
-#EXTINF:-1 tvg-id="Domashniy.ru" tvg-logo="https://i.imgur.com/WaLwOyt.jpeg" group-title="Федеральные · МСК" tvg-name="Домашний (270×152)",Домашний (270×152)
+#EXTINF:-1 tvg-id="Domashniy.ru" tvg-logo="https://i.imgur.com/WaLwOyt.jpeg" group-title="Федеральные" tvg-name="Домашний (270×152)",Домашний (270×152)
 https://cdn.ntv.ru/vitrina1/index.m3u8
-#EXTINF:-1 tvg-id="TV3.ru" tvg-logo="https://i.imgur.com/JLAvq8O.png" group-title="Федеральные · МСК" tvg-name="ТВ-3 (1080p)",ТВ-3 (1080p)
+#EXTINF:-1 tvg-id="TV3.ru" tvg-logo="https://i.imgur.com/JLAvq8O.png" group-title="Федеральные" tvg-name="ТВ-3 (1080p)",ТВ-3 (1080p)
 https://bl.rutube.ru/livestream/7bf12d9c050f9a7ef3728db5730432ae/index.m3u8?s=bPnzJEabhdmbVSSFAqTxtQ&e=2097153903
-#EXTINF:-1 tvg-id="TV3.ru" tvg-logo="https://i.imgur.com/JLAvq8O.png" group-title="Федеральные · МСК" tvg-name="ТВ-3 (270×152)",ТВ-3 (270×152)
+#EXTINF:-1 tvg-id="TV3.ru" tvg-logo="https://i.imgur.com/JLAvq8O.png" group-title="Федеральные" tvg-name="ТВ-3 (270×152)",ТВ-3 (270×152)
 https://cdn.ntv.ru/vitrina16/index.m3u8
-#EXTINF:-1 tvg-id="RENTV.ru" tvg-logo="https://i.imgur.com/0Tu5lte.png" group-title="Федеральные · МСК" tvg-name="РЕН ТВ (270×152)",РЕН ТВ (270×152)
+#EXTINF:-1 tvg-id="RENTV.ru" tvg-logo="https://i.imgur.com/0Tu5lte.png" group-title="Федеральные" tvg-name="РЕН ТВ (270×152)",РЕН ТВ (270×152)
 https://cdn.ntv.ru/vitrina9/index.m3u8
-#EXTINF:-1 tvg-id="TVCentr.ru" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/72/TV_Tsentr_2013_Logo.svg" group-title="Федеральные · МСК" tvg-name="ТВ Центр",ТВ Центр
+#EXTINF:-1 tvg-id="TVCentr.ru" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/72/TV_Tsentr_2013_Logo.svg" group-title="Федеральные" tvg-name="ТВ Центр",ТВ Центр
 https://tvc-hls.cdnvideo.ru/tvc-res/smil:vd9221.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="360News.ru@SD" tvg-name="360° News (1080p)" tvg-logo="https://i.imgur.com/YXDeX8q.png" group-title="Новости",360° News (1080p)
 https://edge-tv-ll.facecast.io/evacoder_hls_hi/UBZfFgtKB1JwTwoDERNQVGGs/index.m3u8
@@ -457,38 +489,6 @@ https://live-tvhope.cdnvideo.ru/tvhope-pull/tvhope_1/playlist.m3u8
 https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz/soyuz/playlist.m3u8
 #EXTINF:-1 group-title="Религиозные" tvg-name="Angel TV на русском (720p)",Angel TV на русском (720p)
 https://janya-digimix.akamaized.net/vglive-sk-955415/russia/ngrp:angelrussia_all/playlist.m3u8
-#EXTINF:-1 tvg-id="NTV.ru@Plus1" tvg-name="НТВ МСК+1 (576p)" tvg-logo="https://i.imgur.com/9r1BKzK.png" group-title="Часовые версии · МСК+1 (UTC+4)",НТВ МСК+1 (576p)
-https://cdn.ntv.ru/ntv1/playlist.m3u8
-#EXTINF:-1 tvg-id="Russia1.ru@Plus1" tvg-name="Россия 1 МСК+1 (1080p)" tvg-logo="https://i.imgur.com/Osd2JHL.png" group-title="Часовые версии · МСК+1 (UTC+4)",Россия 1 МСК+1 (1080p)
-https://stream.smotrim.ru/hls2/russia1_plus1/playlist_5.m3u8
-#EXTINF:-1 tvg-id="NTV.ru@Plus2" tvg-name="НТВ МСК+2 (576p)" tvg-logo="https://i.imgur.com/9r1BKzK.png" group-title="Часовые версии · МСК+2 (UTC+5)",НТВ МСК+2 (576p)
-https://cdn.ntv.ru/ntv2/playlist.m3u8
-#EXTINF:-1 tvg-id="Russia1.ru@Plus2" tvg-name="Россия 1 МСК+2 (1080p)" tvg-logo="https://i.imgur.com/Osd2JHL.png" group-title="Часовые версии · МСК+2 (UTC+5)",Россия 1 МСК+2 (1080p)
-https://stream.smotrim.ru/hls2/russia1_plus2/playlist_5.m3u8
-#EXTINF:-1 tvg-id="RussiaK.ru@Plus2" tvg-name="Россия К МСК+2 (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Russia-Cultura.svg/960px-Russia-Cultura.svg.png" group-title="Часовые версии · МСК+2 (UTC+5)",Россия К МСК+2 (1080p)
-https://stream.smotrim.ru/hls2/russia_k_dubl1/playlist_5.m3u8
-#EXTINF:-1 tvg-id="Russia1.ru@Plus3" tvg-name="Россия 1 МСК+3 (1080p)" tvg-logo="https://i.imgur.com/Osd2JHL.png" group-title="Часовые версии · МСК+3 (UTC+6)",Россия 1 МСК+3 (1080p)
-https://stream.smotrim.ru/hls2/russia1_plus3/playlist_5.m3u8
-#EXTINF:-1 tvg-id="NTV.ru@Plus4" tvg-name="НТВ МСК+4 (576p)" tvg-logo="https://i.imgur.com/9r1BKzK.png" group-title="Часовые версии · МСК+4 (UTC+7)",НТВ МСК+4 (576p)
-https://cdn.ntv.ru/ntv4/playlist.m3u8
-#EXTINF:-1 tvg-id="Russia1.ru@Plus4" tvg-name="Россия 1 МСК+4 (1080p)" tvg-logo="https://i.imgur.com/Osd2JHL.png" group-title="Часовые версии · МСК+4 (UTC+7)",Россия 1 МСК+4 (1080p)
-https://stream.smotrim.ru/hls2/russia1_plus4/playlist_5.m3u8
-#EXTINF:-1 tvg-id="RussiaK.ru@Plus4" tvg-name="Россия К МСК+4 (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Russia-Cultura.svg/960px-Russia-Cultura.svg.png" group-title="Часовые версии · МСК+4 (UTC+7)",Россия К МСК+4 (1080p)
-https://stream.smotrim.ru/hls2/russia_k_dubl2/playlist_5.m3u8
-#EXTINF:-1 tvg-id="Russia1.ru@Plus5" tvg-name="Россия 1 МСК+5 (1080p)" tvg-logo="https://i.imgur.com/Osd2JHL.png" group-title="Часовые версии · МСК+5 (UTC+8)",Россия 1 МСК+5 (1080p)
-https://stream.smotrim.ru/hls2/russia1_plus5/playlist_5.m3u8
-#EXTINF:-1 tvg-id="Russia1.ru@Plus6" tvg-name="Россия 1 МСК+6 (1080p)" tvg-logo="https://i.imgur.com/Osd2JHL.png" group-title="Часовые версии · МСК+6 (UTC+9)",Россия 1 МСК+6 (1080p)
-https://stream.smotrim.ru/hls2/russia1_plus6/playlist_5.m3u8
-#EXTINF:-1 tvg-id="NTV.ru@Plus7" tvg-name="НТВ МСК+7 (576p)" tvg-logo="https://i.imgur.com/9r1BKzK.png" group-title="Часовые версии · МСК+7 (UTC+10)",НТВ МСК+7 (576p)
-https://cdn.ntv.ru/ntv7/playlist.m3u8
-#EXTINF:-1 tvg-id="Russia1.ru@Plus7" tvg-name="Россия 1 МСК+7 (1080p)" tvg-logo="https://i.imgur.com/Osd2JHL.png" group-title="Часовые версии · МСК+7 (UTC+10)",Россия 1 МСК+7 (1080p)
-https://stream.smotrim.ru/hls2/russia1_plus7/playlist_5.m3u8
-#EXTINF:-1 tvg-id="RussiaK.ru@Plus7" tvg-name="Россия К МСК+7 (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Russia-Cultura.svg/960px-Russia-Cultura.svg.png" group-title="Часовые версии · МСК+7 (UTC+10)",Россия К МСК+7 (1080p)
-https://stream.smotrim.ru/hls2/russia_k_dubl3/playlist_5.m3u8
-#EXTINF:-1 tvg-id="Russia1.ru@Plus8" tvg-name="Россия 1 МСК+8 (1080p)" tvg-logo="https://i.imgur.com/Osd2JHL.png" group-title="Часовые версии · МСК+8 (UTC+11)",Россия 1 МСК+8 (1080p)
-https://stream.smotrim.ru/hls2/russia1_plus8/playlist_5.m3u8
-#EXTINF:-1 tvg-id="Russia1.ru@Plus9" tvg-name="Россия 1 МСК+9 (1080p)" tvg-logo="https://i.imgur.com/Osd2JHL.png" group-title="Часовые версии · МСК+9 (UTC+12)",Россия 1 МСК+9 (1080p)
-https://stream.smotrim.ru/hls2/russia1_plus9/playlist_5.m3u8
 #EXTINF:-1 tvg-id="pervy-kanal-eu" tvg-name="Первый канал Европа (576p)" tvg-logo="https://epg.iptvx.one/picons/pervy-kanal-eu.png" group-title="Международные версии",Первый канал Европа (576p)
 https://streaming.thestream.cyou/live/210.m3u8
 #EXTINF:-1 tvg-id="sts-int" tvg-name="СТС International (576p)" tvg-logo="https://epg.iptvx.one/picons/sts-int.png" group-title="Международные версии",СТС International (576p)

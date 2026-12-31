@@ -291,6 +291,10 @@ https://bl.rutube.ru/livestream/a11c890a0ec0730ad33bdaaf2d244e1a/index.m3u8?s=5d
 https://bl.rutube.ru/livestream/d751dcb6c61658ec76461bc166d6e529/index.m3u8?s=-a1X7p2uVTPaUUIAexU9Gw&e=2098703107&scheme=https
 #EXTINF:-1 tvg-name="Мой мир (1080p)" group-title="Познавательные",Мой мир (1080p)
 https://bl.rutube.ru/livestream/0064bd09060c8b8469fef19f269e8a8a/index.m3u8?s=rHCvxd0bt-UZosoKCOYLEQ&e=2098703112&scheme=https
+#EXTINF:-1 tvg-id="DiscoveryChannel.ru@SD" tvg-name="Discovery Channel (1080p, русский)" group-title="Познавательные",Discovery Channel (1080p, русский)
+http://217.113.17.129/Discovery/index.m3u8
+#EXTINF:-1 tvg-id="TLC.ru@SD" tvg-name="TLC (1080p, русский)" group-title="Познавательные",TLC (1080p, русский)
+http://217.113.17.129/Tlc/index.m3u8
 #EXTINF:-1 tvg-id="Prosveshchenie.ru@SD" tvg-name="Просвещение (576p)" tvg-logo="https://i.imgur.com/uppFhhq.png" group-title="Культура и образование",Просвещение (576p)
 http://cdn-01.bonus-tv.ru/prosveschenie_edge/index.m3u8
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/rutube-pervyy-bibliotechnyy.png" group-title="Культура и образование" tvg-name="Первый библиотечный (1080p)",Первый библиотечный (1080p)

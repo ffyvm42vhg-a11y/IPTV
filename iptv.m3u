@@ -117,6 +117,12 @@ https://tass-hls.servicecdn.ru/httpstreamer/tass-loop-main.stream/playlist.m3u8
 http://185.23.80.23:8080/DumaTV/index.m3u8
 #EXTINF:-1 tvg-id="solovjinypomiot" tvg-name="Соловьев Live" tvg-logo="https://epg.iptvx.one/picons/solovjinypomiot.png" group-title="Новости",Соловьев Live
 https://stream.smotrim.ru/hls2/solovievlive/playlist_3.m3u8
+#EXTINF:-1 tvg-name="RT News (англ.) (1080p)" group-title="Новости",RT News (англ.) (1080p)
+https://bl.rutube.ru/livestream/e553770139adc990ee5f54972ff4121b/index.m3u8?s=NyedLTEqNvGSKT4S5qVodA&e=2098703078&scheme=https
+#EXTINF:-1 tvg-name="Царьград (1080p)" group-title="Новости",Царьград (1080p)
+https://bl.rutube.ru/livestream/91815da4edb167b5bd617bae490e57da/index.m3u8?s=Yx64yYQvvkZnyjABCA7czA&e=2098703081&scheme=https
+#EXTINF:-1 tvg-name="РЖД ТВ (1080p)" group-title="Новости",РЖД ТВ (1080p)
+https://bl.rutube.ru/livestream/fc2476d9dea912529d8b996f6d330202/index.m3u8?s=_ATzobPkARhJdTJa6niFeA&e=2098703107&scheme=https
 #EXTINF:-1 tvg-id="MMATVcom.ru@SD" tvg-name="MMA-TV.com (1080p)" tvg-logo="https://i.imgur.com/QhdxNsB.png" group-title="Спортивные",MMA-TV.com (1080p)
 https://streams2.sofast.tv/vglive-sk-462904/playlist.m3u8
 #EXTINF:-1 tvg-id="AstrahanRuSport.ru@SD" tvg-name="Астрахань.Ру Спорт (720p)" tvg-logo="https://i.imgur.com/BKaEtqL.png" group-title="Спортивные",Астрахань.Ру Спорт (720p)
@@ -147,6 +153,10 @@ https://radm.mediacdn.ru/cdn/radost/playlist_sdhigh.m3u8
 https://tv.mediacdn.ru/live/solntse/playlist.m3u8
 #EXTINF:-1 group-title="Детские" tvg-name="Маша и Медведь (360p)",Маша и Медведь (360p)
 https://rpn3.bozztv.com/dvrfl07/ushba79/index.m3u8
+#EXTINF:-1 tvg-name="Детское радио — видео из студии (1080p)" group-title="Детские",Детское радио — видео из студии (1080p)
+https://bl.rutube.ru/livestream/bf296006751f4344e359b3b5dc70be25/index.m3u8?s=fsZU0J0170r3S4FanSLcqw&e=2098703160&scheme=https
+#EXTINF:-1 tvg-name="Ключайка (1080p)" group-title="Детские",Ключайка (1080p)
+https://bl.rutube.ru/livestream/ed497bdb28846536f3928849f8f7e469/index.m3u8?s=SK1OFkOHu1UHEWyrgzfrEg&e=2098703107&scheme=https
 #EXTINF:-1 tvg-name="КиноМеню" tvg-logo="https://ngrch.github.io/iptv/logos/kinomenyu.png" group-title="Кино и сериалы",КиноМеню
 https://stitch.teletarget.ru/vintera/kinomenu/index.m3u8
 #EXTINF:-1 tvg-name="Киносезон" tvg-logo="https://ngrch.github.io/iptv/logos/kinosezon.png" group-title="Кино и сериалы",Киносезон
@@ -181,6 +191,20 @@ http://rtmp.tvpro-online.ru/hls/ch1.m3u8
 https://vod.tuva.ru/kinotv/index.m3u8
 #EXTINF:-1 tvg-id="russky-roman" tvg-name="Русский роман (576p)" tvg-logo="https://iptvx.one/picons/russky-roman.png" group-title="Кино и сериалы",Русский роман (576p)
 http://vod.tuva.ru/rusroman/index.m3u8
+#EXTINF:-1 tvg-name="Кино и Жизнь (1080p)" group-title="Кино и сериалы",Кино и Жизнь (1080p)
+https://bl.rutube.ru/livestream/09e51eefa939595a4ac67182c6fb3e4e/index.m3u8?s=KPVAOr2vMEvmqxH2aJ6YnA&e=2098703085&scheme=https
+#EXTINF:-1 tvg-name="Кинолаффка (1080p)" group-title="Кино и сериалы",Кинолаффка (1080p)
+https://bl.rutube.ru/livestream/3b7d1499da9396462bfd17282d758d30/index.m3u8?s=FkGbeI3pUH-c6PspDGEB_A&e=2098703107&scheme=https
+#EXTINF:-1 tvg-name="Киножелезо (1080p)" group-title="Кино и сериалы",Киножелезо (1080p)
+https://bl.rutube.ru/livestream/4965b7b928c4a143d708ab424be01d37/index.m3u8?s=TJFmNnBu1jez2r_Q5ISQLQ&e=2098703107&scheme=https
+#EXTINF:-1 tvg-name="Epic Media (720p)" group-title="Кино и сериалы",Epic Media (720p)
+https://bl.rutube.ru/livestream/0ed0696149c131d3a7349372d730d4e6/index.m3u8?s=tLW6TfXb5nNIrCGkAXrfFQ&e=2098703107&scheme=https
+#EXTINF:-1 tvg-name="ВДОХ (1080p)" group-title="Кино и сериалы",ВДОХ (1080p)
+https://bl.rutube.ru/livestream/988ec7330fa38c8a1e5980ba7d02dbbe/index.m3u8?s=aPXuw6e08iXOpTsgfEzeXg&e=2098703107&scheme=https
+#EXTINF:-1 tvg-name="Дом кино (576p)" group-title="Кино и сериалы",Дом кино (576p)
+https://streaming.televizor-24-tochka.ru/live/44.m3u8
+#EXTINF:-1 tvg-name="Русский детектив (576p)" group-title="Кино и сериалы",Русский детектив (576p)
+https://flussonic.mkpnet.ru/tv-2997fed720614567/video.m3u8
 #EXTINF:-1 tvg-id="Maidan.ru@SD" tvg-name="Майдан (720p)" tvg-logo="https://i.imgur.com/C8CCjZK.png" group-title="Музыкальные",Майдан (720p)
 https://live-maidantv.cdnvideo.ru/maidantv/maidantv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="MuzSoyuz.ru@SD" tvg-name="Муз Союз (576p)" tvg-logo="https://i.imgur.com/Puk1Bhx.png" group-title="Музыкальные",Муз Союз (576p)
@@ -221,6 +245,8 @@ https://59ec5453559f0.streamlock.net/energytvmusic/smil:VIVALIVETV/index.m3u8
 https://bl.rutube.ru/livestream/6ad623fe9b908f3823c47e77cd981cd4/index.m3u8?s=gTnOIEcCMKNi4fcsdQyI7A&e=2097192884
 #EXTINF:-1 tvg-id="onemuz" tvg-name="Первый музыкальный HD" tvg-logo="https://iptvx.one/picons/1muz.png" group-title="Музыкальные",Первый музыкальный HD
 http://hz1.teleport.cc/HLS/HD.m3u8
+#EXTINF:-1 tvg-name="Восток ТВ (576p)" group-title="Музыкальные",Восток ТВ (576p)
+https://bl.rutube.ru/livestream/69c54c756c1d5e789c489398a8725835/index.m3u8?s=JnXY8PFWrjN-TbSyF-PZug&e=2098703160&scheme=https
 #EXTINF:-1 tvg-name="Joy Cook" tvg-logo="https://ngrch.github.io/iptv/logos/joy-cook.png" group-title="Познавательные",Joy Cook
 https://stitch.teletarget.ru/peerstv/joycook/index.m3u8
 #EXTINF:-1 tvg-id="RTDocumentary.ru@Russian" tvg-name="RT Документальный (1080p)" tvg-logo="https://i.imgur.com/aeu5zIC.png" group-title="Познавательные",RT Документальный (1080p)
@@ -251,6 +277,20 @@ https://rpn3.bozztv.com/dvrfl07/ushba-rvisionmotor/index.m3u8
 http://live-3.otcnet.ru/nashatema/index.m3u8
 #EXTINF:-1 tvg-id="otkryty-mir" tvg-name="Открытый мир (576p)" tvg-logo="https://iptvx.one/picons/otkryty-mir.png" group-title="Познавательные",Открытый мир (576p)
 http://v4.proofix.ru/0mir/index.m3u8
+#EXTINF:-1 tvg-name="Плюс минус 16 (1080p)" group-title="Познавательные",Плюс минус 16 (1080p)
+https://bl.rutube.ru/livestream/99d4597cea881a27cf7dd6e65a74dade/index.m3u8?s=GLqyQ8geSHVJKFICHbTwNg&e=2098703160&scheme=https
+#EXTINF:-1 tvg-name="Нано ТВ (576p)" group-title="Познавательные",Нано ТВ (576p)
+https://bl.rutube.ru/livestream/cf958b6c9ae4504be5fc2c1de358a017/index.m3u8?s=eTzPKXsKnjxiMRvKjTW32w&e=2098703051&scheme=https
+#EXTINF:-1 tvg-name="Наука (576p)" group-title="Познавательные",Наука (576p)
+https://vod.tuva.ru/nauka2/index.m3u8
+#EXTINF:-1 tvg-name="Ратник (1080p)" group-title="Познавательные",Ратник (1080p)
+https://bl.rutube.ru/livestream/13b0320238d7938a2deffb4065068986/index.m3u8?s=p_KC4GboEcbqI6jL_FGx3A&e=2098703081&scheme=https
+#EXTINF:-1 tvg-name="Тайна ТВ (576p)" group-title="Познавательные",Тайна ТВ (576p)
+https://bl.rutube.ru/livestream/a11c890a0ec0730ad33bdaaf2d244e1a/index.m3u8?s=5dw3FfqEIxWOd79mYNz5Eg&e=2098703088&scheme=https
+#EXTINF:-1 tvg-name="Центральное телевидение (576p)" group-title="Познавательные",Центральное телевидение (576p)
+https://bl.rutube.ru/livestream/d751dcb6c61658ec76461bc166d6e529/index.m3u8?s=-a1X7p2uVTPaUUIAexU9Gw&e=2098703107&scheme=https
+#EXTINF:-1 tvg-name="Мой мир (1080p)" group-title="Познавательные",Мой мир (1080p)
+https://bl.rutube.ru/livestream/0064bd09060c8b8469fef19f269e8a8a/index.m3u8?s=rHCvxd0bt-UZosoKCOYLEQ&e=2098703112&scheme=https
 #EXTINF:-1 tvg-id="Prosveshchenie.ru@SD" tvg-name="Просвещение (576p)" tvg-logo="https://i.imgur.com/uppFhhq.png" group-title="Культура и образование",Просвещение (576p)
 http://cdn-01.bonus-tv.ru/prosveschenie_edge/index.m3u8
 #EXTINF:-1 tvg-logo="https://ngrch.github.io/iptv/logos/rutube-pervyy-bibliotechnyy.png" group-title="Культура и образование" tvg-name="Первый библиотечный (1080p)",Первый библиотечный (1080p)
@@ -287,6 +327,12 @@ https://bl.rutube.ru/livestream/32dc45cf878497abe1c9695e228f039b/index.m3u8?s=29
 https://bl.rutube.ru/livestream/392b4686b770bae2da6bf5ac4574add5/index.m3u8?e=2068731801&s=tenr-yHXUv1wibfka78s2A
 #EXTINF:-1 tvg-id="7tv" tvg-name="7 TV (576p)" tvg-logo="https://iptvx.one/picons/7tv.png" group-title="Развлекательные и стиль жизни",7 TV (576p)
 http://v4.proofix.ru:80/7tv-live/index.m3u8
+#EXTINF:-1 tvg-name="ЧЕ! (576p)" group-title="Развлекательные и стиль жизни",ЧЕ! (576p)
+https://bl.rutube.ru/livestream/5bbff90167d1b1d88fda92376ec7a651/index.m3u8?s=EFY89nUmtxO9fUmCnvDs5g&e=2098703051&scheme=https
+#EXTINF:-1 tvg-name="RUTUBE TV (1080p)" group-title="Развлекательные и стиль жизни",RUTUBE TV (1080p)
+https://bl.rutube.ru/livestream/9ae8e8a6dc58bdad66190475f9872ecd/index.m3u8?s=oPuWOhOViEs62CyhIgB7Kw&e=2098703051&scheme=https
+#EXTINF:-1 tvg-name="Luxury SD" group-title="Развлекательные и стиль жизни",Luxury SD
+https://bl.rutube.ru/livestream/5e5c002f266cbb781058c145b0522b5c/index.m3u8?s=J-wZbxeCjFrTnDAUpPX3HQ&e=2098703160&scheme=https
 #EXTINF:-1 tvg-id="Channel12.ru@SD" tvg-name="12 канал (1080p)" tvg-logo="https://i.imgur.com/OA9hm6e.png" group-title="Региональные и общие",12 канал (1080p)
 https://12channel.bonus-tv.ru/cdn/12channel/playlist.m3u8
 #EXTINF:-1 tvg-id="360.ru@SD" tvg-name="360° (1080p)" tvg-logo="https://i.imgur.com/VTJqdoX.png" group-title="Региональные и общие",360° (1080p)
@@ -481,6 +527,56 @@ http://serv30.vintera.tv:8081/sochi/sochi24_tv/playlist.m3u8
 https://online.guberniya.tv/hls/gub_3500K/Guberniya_HD_3500K.m3u8
 #EXTINF:-1 tvg-id="trk-ryazan" tvg-name="ТКР Рязань (720p)" tvg-logo="https://epg.iptvx.one/picons/trk-ryazan.png" group-title="Региональные и общие",ТКР Рязань (720p)
 http://live.tkr.cdnvideo.ru/tkr/tkr.sdp/playlist.m3u8
+#EXTINF:-1 tvg-name="78 — Санкт-Петербург (1080p)" group-title="Региональные и общие",78 — Санкт-Петербург (1080p)
+https://bl.rutube.ru/livestream/bbf23277dbd0dd0e6a623526d4c3f8c9/index.m3u8?s=9q4k3rUr-A2evC5m5GoCSQ&e=2098703050&scheme=https
+#EXTINF:-1 tvg-name="ОТС — Новосибирск (1080p)" group-title="Региональные и общие",ОТС — Новосибирск (1080p)
+https://bl.rutube.ru/livestream/39c5bfe012402990e6402eded8bdc761/index.m3u8?s=s27CDo67441IatDhqQ8QPw&e=2098703134&scheme=https
+#EXTINF:-1 tvg-name="Абакан 24 (1080p)" group-title="Региональные и общие",Абакан 24 (1080p)
+https://bl.rutube.ru/livestream/7c5ae60686a94e04691f6917e1dec066/index.m3u8?s=wuF3pLjvZnNZzFipgmI51Q&e=2098703054&scheme=https
+#EXTINF:-1 tvg-name="41 Регион (1080p)" group-title="Региональные и общие",41 Регион (1080p)
+https://bl.rutube.ru/livestream/aff0a2b356d2e1eef55bdb868be4dcc3/index.m3u8?s=Cha_bJyS81EoYbe5DdwqjQ&e=2098703134&scheme=https
+#EXTINF:-1 tvg-name="Кубань 24 (720p)" group-title="Региональные и общие",Кубань 24 (720p)
+https://bl.rutube.ru/livestream/cb2f1d99b88c9b4d38df05cd7fa0a6c2/index.m3u8?s=s81DIPxyZnRRqDKuDby8RA&e=2098703054&scheme=https
+#EXTINF:-1 tvg-name="Первый Крымский (576p)" group-title="Региональные и общие",Первый Крымский (576p)
+https://bl.rutube.ru/livestream/3bbbfe178e58ca0830a701e0624f20d8/index.m3u8?s=HjyNIre-BatMMfk7PhLJzQ&e=2098703057&scheme=https
+#EXTINF:-1 tvg-name="Самотлор (1080p)" group-title="Региональные и общие",Самотлор (1080p)
+https://bl.rutube.ru/livestream/695f0fdefc96b6f7f2b4a311b71f596b/index.m3u8?s=xETN62QFVmVO6c-uAKiFvg&e=2098703134&scheme=https
+#EXTINF:-1 tvg-name="Липецкое время (720p)" group-title="Региональные и общие",Липецкое время (720p)
+https://bl.rutube.ru/livestream/23afd7debed1cfc7a8efa0827c24d836/index.m3u8?s=Pq2gN8QCUtJzmuXdSROJBw&e=2098703057&scheme=https
+#EXTINF:-1 tvg-name="НТС — Иркутск (1080p)" group-title="Региональные и общие",НТС — Иркутск (1080p)
+https://bl.rutube.ru/livestream/b4c501ea4129408a3c195f9ae4359c0e/index.m3u8?s=khqgzI1ZP5T_wPnzedO3wQ&e=2098703062&scheme=https
+#EXTINF:-1 tvg-name="7 канал — Красноярск (1080p)" group-title="Региональные и общие",7 канал — Красноярск (1080p)
+https://bl.rutube.ru/livestream/a0e83fe5c23fc219886f7d7f084a8cb4/index.m3u8?s=rOruf5MUQ5iNZKycrGI5QA&e=2098703080&scheme=https
+#EXTINF:-1 tvg-name="Барс — Иваново (1080p)" group-title="Региональные и общие",Барс — Иваново (1080p)
+https://bl.rutube.ru/livestream/f79ff24ad16cf5f5eb52994647596d13/index.m3u8?s=6VDqzjRdJ4NRSMG5yJxTlg&e=2098703134&scheme=https
+#EXTINF:-1 tvg-name="Инфо 24 (1080p)" group-title="Региональные и общие",Инфо 24 (1080p)
+https://bl.rutube.ru/livestream/b8079a6e1e184643d9a17c42469a1f30/index.m3u8?s=5vgd4BsN71nyGMmG4PuzPw&e=2098703134&scheme=https
+#EXTINF:-1 tvg-name="Ямал-Медиа (1080p)" group-title="Региональные и общие",Ямал-Медиа (1080p)
+https://bl.rutube.ru/livestream/c0de1d61969a7fbdf6c68ca0b8a67769/index.m3u8?s=gnDJpjcqtd2VNC7mFAfrow&e=2098703080&scheme=https
+#EXTINF:-1 tvg-name="Омск ТВ (1080p)" group-title="Региональные и общие",Омск ТВ (1080p)
+https://bl.rutube.ru/livestream/9927a61345cbec5aac6558f6c5454d61/index.m3u8?s=1DxVq7cn-bm-laNkpE8v2Q&e=2098703080&scheme=https
+#EXTINF:-1 tvg-name="Импульс Севера (1080p)" group-title="Региональные и общие",Импульс Севера (1080p)
+https://bl.rutube.ru/livestream/342a3e4f3c9bb0d7830a52af0d956c44/index.m3u8?s=OypXkc123GkLtChuOxIWwg&e=2098703134&scheme=https
+#EXTINF:-1 tvg-name="Бийское телевидение (1080p)" group-title="Региональные и общие",Бийское телевидение (1080p)
+https://bl.rutube.ru/livestream/671239d68ada3000a154a68efa0c7813/index.m3u8?s=kCjnXAxkoTfEueRwcBcUQQ&e=2098703080&scheme=https
+#EXTINF:-1 tvg-name="Липецк 24 (1080p)" group-title="Региональные и общие",Липецк 24 (1080p)
+https://bl.rutube.ru/livestream/b04fc212802bbf7ec94768c029e54aa9/index.m3u8?s=baviYu37g6w5pGvbLxyAiA&e=2098703134&scheme=https
+#EXTINF:-1 tvg-name="ЮУрГУ-ТВ (720p)" group-title="Региональные и общие",ЮУрГУ-ТВ (720p)
+https://bl.rutube.ru/livestream/f6160b4e48cb32b4d5438c66c83b69dc/index.m3u8?s=5nVxf6AO1TpwSJvjrPLMfg&e=2098703138&scheme=https
+#EXTINF:-1 tvg-name="Сангат (1080p)" group-title="Региональные и общие",Сангат (1080p)
+https://bl.rutube.ru/livestream/dce1080977de5e89dcbd1dd24d014b4e/index.m3u8?s=dghHn3-MXPfxpQS-W_cFJw&e=2098703062&scheme=https
+#EXTINF:-1 tvg-name="Новый век — Тамбов (1080p)" group-title="Региональные и общие",Новый век — Тамбов (1080p)
+https://bl.rutube.ru/livestream/7748a2530116682fa185a156ce1d09a3/index.m3u8?s=gKdqgHIh8iXnwo7cbfDgQw&e=2098703138&scheme=https
+#EXTINF:-1 tvg-name="ТИВИСИ Восточная Сибирь (1080p)" group-title="Региональные и общие",ТИВИСИ Восточная Сибирь (1080p)
+https://bl.rutube.ru/livestream/047d8b76295c88df33da226a057f2492/index.m3u8?s=-Ayg7GkCzI-UZnhWnqHnNw&e=2098703062&scheme=https
+#EXTINF:-1 tvg-name="Сейм — Курск (1080p)" group-title="Региональные и общие",Сейм — Курск (1080p)
+https://bl.rutube.ru/livestream/58406cad9cc435f48a62209e076e8a9b/index.m3u8?s=lpt9y1lEEv8GfAlGkgGEcw&e=2098703080&scheme=https
+#EXTINF:-1 tvg-name="Среда (1080p)" group-title="Региональные и общие",Среда (1080p)
+https://bl.rutube.ru/livestream/5fa486bf465c8735fff9f41b372610cc/index.m3u8?s=eL3rdeVqpBklO5rQiU1-5g&e=2098703142&scheme=https
+#EXTINF:-1 tvg-name="Таврия (1080p)" group-title="Региональные и общие",Таврия (1080p)
+https://bl.rutube.ru/livestream/c5a272dc23ad505667bc2b54f98a3241/index.m3u8?s=VV2T8zpvn9UG7MVx84Z6Tg&e=2098703061&scheme=https
+#EXTINF:-1 tvg-name="Первоуральск ТВ (1080p)" group-title="Региональные и общие",Первоуральск ТВ (1080p)
+https://bl.rutube.ru/livestream/59e0373a9aa587e06aeaf9009f86ded1/index.m3u8?s=8jyBzzfnoVskbX1ld5Js_w&e=2098703080&scheme=https
 #EXTINF:-1 tvg-id="3ABNRussia.ru@SD" tvg-name="3ABN Russia (720p)" tvg-logo="https://i.imgur.com/4fhBbam.png" group-title="Религиозные",3ABN Russia (720p)
 https://hls.tv.3angels.ru/stream.m3u8
 #EXTINF:-1 tvg-id="HopeChannelRussia.ru@SD" tvg-name="Hope Channel Russia (720p)" tvg-logo="https://i.imgur.com/ah6VnFJ.png" group-title="Религиозные",Hope Channel Russia (720p)
@@ -489,6 +585,10 @@ https://live-tvhope.cdnvideo.ru/tvhope-pull/tvhope_1/playlist.m3u8
 https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz/soyuz/playlist.m3u8
 #EXTINF:-1 group-title="Религиозные" tvg-name="Angel TV на русском (720p)",Angel TV на русском (720p)
 https://janya-digimix.akamaized.net/vglive-sk-955415/russia/ngrp:angelrussia_all/playlist.m3u8
+#EXTINF:-1 tvg-name="Хузур ТВ [не круглосуточно] (1080p)" group-title="Религиозные",Хузур ТВ [не круглосуточно] (1080p)
+https://hls-mycdn08724960135.cdnvideo.ru/mycdn08724960135/stream1/playlist.m3u8
+#EXTINF:-1 tvg-name="ТБВ (1080p)" group-title="Религиозные",ТБВ (1080p)
+https://bl.rutube.ru/livestream/68b2533a29f7de163842baf1b9dfc17e/index.m3u8?s=g_fYtix0hy7YVvWDRr0E8Q&e=2098703112&scheme=https
 #EXTINF:-1 tvg-id="pervy-kanal-eu" tvg-name="Первый канал Европа (576p)" tvg-logo="https://epg.iptvx.one/picons/pervy-kanal-eu.png" group-title="Международные версии",Первый канал Европа (576p)
 https://streaming.thestream.cyou/live/210.m3u8
 #EXTINF:-1 tvg-id="sts-int" tvg-name="СТС International (576p)" tvg-logo="https://epg.iptvx.one/picons/sts-int.png" group-title="Международные версии",СТС International (576p)
@@ -497,7 +597,13 @@ http://178.134.1.158:8081/CTC/index.m3u8
 http://178.134.1.158:8081/5channel/index.m3u8
 #EXTINF:-1 tvg-id="karusel-int" tvg-name="Карусель International" tvg-logo="https://epg.iptvx.one/picons/karusel.png" group-title="Международные версии",Карусель International
 https://streaming.thestream.cyou/live/232-req_offset_28000000-req_window_0-1k_v5.m3u8
+#EXTINF:-1 tvg-name="Первый канал Армении — международный (1080p)" group-title="Международные версии",Первый канал Армении — международный (1080p)
+https://bl.rutube.ru/livestream/d0df7ad80fdc9909f9630efbdd2653f5/index.m3u8?s=W_K-pjP-9JzuhHaxvVaf7g&e=2098703061&scheme=https
 #EXTINF:-1 tvg-id="Zvezda.ru@HD" tvg-name="Звезда — резерв (1080p)" group-title="Резервные источники",Звезда — резерв (1080p)
 https://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist.m3u8
 #EXTINF:-1 tvg-id="ntv" tvg-name="НТВ — резерв (1080p)" tvg-logo="https://iptvx.one/picons/ntv.png" group-title="Резервные источники",НТВ — резерв (1080p)
 https://cdn.ntv.ru/ntv-msk_hd/index.m3u8
+#EXTINF:-1 tvg-name="Ювелирочка (1080p)" group-title="Телемагазины",Ювелирочка (1080p)
+https://bl.rutube.ru/livestream/952d5c34025490b062ef6620ecab6620/index.m3u8?s=OtLtNjhdG67-W7Pq2QvBxQ&e=2098703050&scheme=https
+#EXTINF:-1 tvg-name="Shopping at Home (1080p)" group-title="Телемагазины",Shopping at Home (1080p)
+https://bl.rutube.ru/livestream/75d440a39a0aa9b71f55a71341bebe1e/index.m3u8?s=dFlYmfZTFuRf67mJq998Pg&e=2098703116&scheme=https
